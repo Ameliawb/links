@@ -1,0 +1,134 @@
+{
+  "name": "Amelia Winger-Bearskin",
+  "tagline": "Artist · Developer Advocate · AI Educator",
+  "bio": "Building with AI since 2011. Work on view at the Whitney; in the collections of the Guggenheim and the Smithsonian. Seneca-Cayuga Nation of Oklahoma. Brooklyn.",
+  "photo": "",
+  "cta": {
+    "label": "Get in touch",
+    "url": "https://docs.google.com/forms/d/e/1FAIpQLScWAKs_sTqhVPJLbPeVd1x9_kZ4xzZRazE8aQMpfPIAOYXE_Q/viewform"
+  },
+  "now": {
+    "kicker": "Now · MoMA × Anthropic Creative Sprint",
+    "title": "Kin Garden",
+    "text": "Selected for the MoMA × Anthropic Creative Sprint. Companions inspired by the people you love reflect on your day through real works from MoMA's collection. With Samar Yunes. Final presentation at MoMA, Dec 4.",
+    "image": "https://raw.githubusercontent.com/Ameliawb/MoMAxAnthropic/main/docs/images/garden-thumb.gif",
+    "links": [
+      {
+        "label": "Read the story",
+        "url": "https://www.studioamelia.com/kin-garden"
+      },
+      {
+        "label": "Try it live",
+        "url": "https://kin-garden.vercel.app"
+      },
+      {
+        "label": "Code",
+        "url": "https://github.com/Ameliawb/MoMAxAnthropic"
+      }
+    ]
+  },
+  "sections": [
+    {
+      "title": "On view",
+      "items": [
+        {
+          "title": "Whitney Museum of American Art",
+          "meta": "artport: A History of Internet Art · Nov 21, 2026 – Mar 28, 2027",
+          "url": "https://whitney.org/exhibitions/artport-25",
+          "highlight": true
+        },
+        {
+          "title": "Frist Art Museum",
+          "meta": "Shimmer: Dreaming the Posthuman · through Jan 3, 2027",
+          "url": "https://fristartmuseum.org/exhibition/shimmer-dreaming-the-posthuman/"
+        },
+        {
+          "title": "ICA at MECA&D",
+          "meta": "Dear Data · through Dec 13, 2026",
+          "url": "https://meca.edu/ica/dear-data/"
+        }
+      ]
+    },
+    {
+      "title": "In the collections of",
+      "chips": [
+        "Whitney Museum of American Art",
+        "Guggenheim Museum",
+        "Smithsonian American Art Museum"
+      ]
+    },
+    {
+      "title": "Art × AI",
+      "items": [
+        {
+          "title": "Sky/World Death/World",
+          "meta": "Whitney artport commission · returns on whitney.org Mar 15–21, 2027",
+          "url": "https://whitney.org/exhibitions/amelia-winger-bearskin"
+        },
+        {
+          "title": "Nearest Neighbor",
+          "meta": "Christie's Augmented Intelligence, the first AI sale at a major auction house",
+          "url": "https://www.studioamelia.com/nearestneighbor"
+        },
+        {
+          "title": "Seed Protocol",
+          "meta": "Feral File · curated by Christiane Paul",
+          "url": "https://www.studioamelia.com/seed-protocol"
+        },
+        {
+          "title": "Collective Wisdom",
+          "meta": "Book · MIT Press",
+          "url": "https://www.studioamelia.com/collectivewisdom"
+        }
+      ]
+    },
+    {
+      "title": "Developers × AI",
+      "items": [
+        {
+          "title": "Developer education at scale",
+          "meta": "Former Developer Evangelist at Contentful · programs reached ~100,000 developers",
+          "url": "https://www.studioamelia.com"
+        },
+        {
+          "title": "AI enablement",
+          "meta": "Leading AI enablement for government teams across 11 states · teaching responsible AI at Hunter College",
+          "url": "https://www.studioamelia.com/about"
+        },
+        {
+          "title": "Wampum.Codes",
+          "meta": "Award-winning podcast · an ethical framework for software from Indigenous values",
+          "url": "https://www.studioamelia.com/wampum"
+        },
+        {
+          "title": "Stabilizing Futures: Good For What",
+          "meta": "Mapping housing loss with AI · with New America",
+          "url": "https://www.goodforwhat.org"
+        },
+        {
+          "title": "Stupid Hackathon",
+          "meta": "Founder",
+          "url": "https://stupidhackathon.com"
+        }
+      ]
+    },
+    {
+      "title": "Honors",
+      "chips": [
+        "MacArthur Foundation Award · Sundance AOP cohort",
+        "Engadget $100k Alternative Realities Prize",
+        "Mozilla Fellow · MIT Co-Creation Studio"
+      ]
+    }
+  ],
+  "footer": [
+    {
+      "label": "studioamelia.com",
+      "url": "https://www.studioamelia.com"
+    },
+    {
+      "label": "Contact",
+      "url": "https://docs.google.com/forms/d/e/1FAIpQLScWAKs_sTqhVPJLbPeVd1x9_kZ4xzZRazE8aQMpfPIAOYXE_Q/viewform"
+    }
+  ]
+}
