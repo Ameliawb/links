@@ -1,7 +1,7 @@
 {
   "name": "Amelia Winger-Bearskin",
-  "tagline": "Artist · Developer Advocate · AI Educator",
-  "bio": "Building with AI since 2011. Work on view at the Whitney; in the collections of the Guggenheim and the Smithsonian. Seneca-Cayuga Nation of Oklahoma. Brooklyn.",
+  "tagline": "Artist & Technologist",
+  "bio": "Associate Professor at Hunter College, CUNY, where I lead the Co-Creation cohort. Building with AI since 2011. Work on view at the Whitney; in the collections of the Guggenheim and the Smithsonian. I'm a member of the Seneca-Cayuga Nation of Oklahoma and live in Brooklyn, NY.",
   "photo": "photo.jpg",
   "cta": {
     "label": "Get in touch",
@@ -54,7 +54,10 @@
       "chips": [
         "Whitney Museum of American Art",
         "Guggenheim Museum",
-        "Smithsonian American Art Museum"
+        "Smithsonian American Art Museum",
+        "KADIST",
+        "McCord Museum",
+        "Thoma Foundation"
       ]
     },
     {
@@ -115,9 +118,14 @@
     {
       "title": "Honors",
       "chips": [
-        "MacArthur Foundation Award · Sundance AOP cohort",
-        "Engadget $100k Alternative Realities Prize",
-        "Mozilla Fellow · MIT Co-Creation Studio"
+        "Stanford HAI Research Fellow · Artist & Technologist in Residence",
+        "Sundance Art of Practice Fellow · MacArthur Foundation",
+        "$1M Bloomberg Mayors Challenge · IDEA New Rochelle",
+        "$100k Engadget Alternative Realities Prize",
+        "Former Banks Preeminence Chair in AI & the Arts · University of Florida",
+        "Mozilla Fellow · MIT Co-Creation Studio",
+        "New America Housing & AI Fellow",
+        "ACLS Digital Justice Grant"
       ]
     }
   ],
