@@ -2,96 +2,157 @@
 <html lang="en">
 <head>
   <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <meta name="theme-color" content="#0B1020" />
   <title>Amelia Winger-Bearskin · Links</title>
   <meta name="description" content="Artist and technologist. Professor at Hunter College. Now: Kin Garden for the MoMA × Anthropic Creative Sprint. On view at the Whitney." />
   <meta property="og:title" content="Amelia Winger-Bearskin" />
   <meta property="og:description" content="Now: Kin Garden, MoMA × Anthropic Creative Sprint · On view at the Whitney" />
-  <meta property="og:image" content="https://raw.githubusercontent.com/Ameliawb/MoMAxAnthropic/main/docs/images/garden-hero.png" />
+  <meta property="og:image" content="https://links.studioamelia.com/kin-garden.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700..900&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" />
   <style>
+    /* Kin Garden v5 · Desert dusk (Samar Younes's palette): night indigo sinking into warm sand,
+       colour lives on the kin, one orange signal. Two typefaces: Doto (the world's voice) and Libre Franklin. */
     :root {
-      --bg: #0f0c09; --ink: #f1eadb; --muted: #b4aa96; --line: rgba(241,234,219,.14);
-      --glow: #e8b36a; --moss: #9fd1a8; --card: rgba(22,18,13,.72);
-      --serif: "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
-      --sans: -apple-system, "Helvetica Neue", Helvetica, Arial, sans-serif;
+      --ink: #0B1020; --night-low: #1B1830; --sand: #E3B98C; --sky: #C6DAD8; --paper: #EFE8D8;
+      --signal: #FF5A1F; --label: #FF6A2B; --brass: #B98F3E;
+      --terracotta: #D9532B; --sun: #F2D23A; --violet: #7B5CC4; --dusk: #6F9FD8;
+      --line: color-mix(in srgb, var(--paper) 24%, transparent);
+      --card: color-mix(in srgb, var(--ink) 82%, transparent);
+      --dot: "Doto", ui-monospace, monospace;
+      --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
     }
     * { box-sizing: border-box; }
-    html, body { margin: 0; background: var(--bg); color: var(--ink); font-family: var(--sans); -webkit-font-smoothing: antialiased; }
-    body::before { /* the Kin Garden evening sky, softly behind everything */
-      content: ""; position: fixed; inset: 0; z-index: -1;
-      background: linear-gradient(180deg, rgba(15,12,9,.35), rgba(15,12,9,.92) 55%, var(--bg)),
-                  url("https://raw.githubusercontent.com/Ameliawb/MoMAxAnthropic/main/docs/images/garden-hero.png") center top / cover no-repeat;
+    html { background: var(--ink); }
+    body {
+      margin: 0; color: var(--paper); font: 400 16px/1.45 var(--sans); -webkit-font-smoothing: antialiased;
+      background: linear-gradient(to bottom, var(--ink) 0%, var(--night-low) 78%, color-mix(in srgb, var(--sand) 22%, var(--night-low)) 100%) fixed;
+      min-height: 100vh;
     }
-    main { max-width: 560px; margin: 0 auto; padding: 44px 20px 56px; }
+    #field { position: fixed; inset: 0; z-index: -1; pointer-events: none; opacity: .5; }
+    main { max-width: 560px; margin: 0 auto; padding: max(30px, env(safe-area-inset-top)) 20px 60px; }
     a { color: inherit; }
 
+    /* header: the kin cluster holds the photo, the name carries the screen */
     header { text-align: center; }
-    .avatar { width: 104px; height: 104px; border-radius: 50%; object-fit: cover; border: 1px solid var(--line); box-shadow: 0 0 40px rgba(232,179,106,.25); background: #2a2016; }
-    .avatar.initials { display: inline-flex; align-items: center; justify-content: center; font-family: var(--serif); font-size: 2rem; color: var(--glow); }
-    h1 { font-family: var(--serif); font-weight: 400; font-size: 2.1rem; margin: 16px 0 4px; letter-spacing: -.01em; }
-    .tagline { color: var(--glow); font-size: .82rem; letter-spacing: .12em; text-transform: uppercase; margin: 0 0 12px; }
-    .bio { color: var(--muted); font-size: .95rem; line-height: 1.55; margin: 0 auto; max-width: 44ch; }
+    .kin { position: relative; width: 210px; height: 210px; margin: 0 auto -6px; }
+    .kin svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: turn 90s linear infinite; }
+    .avatar { position: absolute; left: 50%; top: 50%; width: 108px; height: 108px; transform: translate(-50%, -50%); border-radius: 50%; object-fit: cover; background: var(--night-low); box-shadow: 0 0 0 3px var(--ink), 0 0 0 4.5px var(--brass), 0 0 48px color-mix(in srgb, var(--sand) 30%, transparent); }
+    .avatar.initials { display: flex; align-items: center; justify-content: center; font: 900 2rem var(--dot); color: var(--paper); }
+    @keyframes turn { to { transform: rotate(360deg); } }
+    h1 { font: 800 clamp(2.3rem, 10.5vw, 3.1rem)/.94 var(--sans); letter-spacing: -.035em; margin: 10px auto 10px; max-width: 10ch; text-wrap: balance; }
+    .tagline { font: 800 .82rem/1 var(--dot); letter-spacing: .16em; text-transform: uppercase; color: var(--label); text-shadow: 0 0 14px rgba(255,106,43,.45); margin: 0 0 14px; }
+    .bio { font-size: .97rem; line-height: 1.5; opacity: .74; margin: 0 auto; max-width: 42ch; text-wrap: pretty; }
+    .cta { display: inline-block; margin-top: 18px; font: 800 1.35rem/1 var(--sans); letter-spacing: -.01em; text-decoration: none; padding-bottom: 6px; border-bottom: 4px solid var(--signal); transition: color .2s; }
+    .cta:hover { color: var(--label); }
 
-    .cta { display: inline-block; margin-top: 16px; padding: 10px 22px; border-radius: 999px; border: 1px solid var(--glow); color: var(--glow); text-decoration: none; font-size: .92rem; letter-spacing: .02em; transition: all .2s; }
-    .cta:hover { background: var(--glow); color: var(--bg); }
-    .now { margin-top: 30px; border: 1px solid rgba(232,179,106,.35); border-radius: 18px; overflow: hidden; background: var(--card); backdrop-filter: blur(6px); box-shadow: 0 0 60px rgba(232,179,106,.12); }
-    .now img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; }
+    /* the Now card */
+    .now { margin-top: 34px; border: 1.5px solid color-mix(in srgb, var(--paper) 45%, transparent); background: var(--card); }
+    .now .media { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--ink); border-bottom: 1.5px solid var(--line); }
     .now .body { padding: 18px 18px 20px; }
-    .kicker { display: inline-flex; align-items: center; gap: 8px; color: var(--moss); font-size: .75rem; letter-spacing: .1em; text-transform: uppercase; }
-    .kicker::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--moss); box-shadow: 0 0 10px var(--moss); animation: pulse 2.4s ease-in-out infinite; }
-    @keyframes pulse { 50% { opacity: .35; } }
-    .now h2 { font-family: var(--serif); font-weight: 400; font-size: 1.9rem; margin: 6px 0 8px; }
-    .now p { color: var(--muted); line-height: 1.55; margin: 0 0 16px; font-size: .95rem; }
-    .btns { display: grid; grid-template-columns: 1.3fr 1fr .7fr; gap: 8px; }
-    .btn { display: block; text-align: center; text-decoration: none; padding: 12px 10px; border-radius: 999px; border: 1px solid var(--line); font-size: .92rem; transition: all .2s; }
-    .btn:first-child { background: var(--ink); color: var(--bg); border-color: var(--ink); font-weight: 600; }
-    .btn:hover { border-color: var(--glow); }
-    .btn:first-child:hover { background: var(--glow); border-color: var(--glow); }
+    .kicker { display: inline-flex; align-items: center; gap: 9px; font: 800 .72rem/1.3 var(--dot); letter-spacing: .14em; text-transform: uppercase; color: var(--label); }
+    .kicker::before { content: ""; flex: none; width: 8px; height: 8px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 12px var(--signal); animation: pulse 2.4s ease-in-out infinite; }
+    @keyframes pulse { 50% { opacity: .3; } }
+    .now h2 { font: 900 2.3rem/1 var(--dot); letter-spacing: .02em; margin: 10px 0 10px; }
+    .now p { margin: 0 0 18px; line-height: 1.5; opacity: .78; font-size: .96rem; text-wrap: pretty; }
+    .btns { display: grid; grid-template-columns: 1.25fr 1fr .7fr; gap: 8px; }
+    .btn { display: flex; align-items: center; justify-content: center; min-height: 46px; text-align: center; text-decoration: none; padding: 10px 8px; border: 1.5px solid color-mix(in srgb, var(--paper) 55%, transparent); font: 800 .74rem/1.1 var(--dot); letter-spacing: .1em; text-transform: uppercase; transition: background .15s, color .15s, border-color .15s; }
+    .btn:hover { background: var(--paper); color: var(--ink); border-color: var(--paper); }
+    .btn:first-child { background: var(--paper); color: var(--ink); border-color: var(--paper); font: 800 1rem/1.1 var(--sans); letter-spacing: -.01em; text-transform: none; box-shadow: inset 0 -4px 0 var(--signal); }
+    .btn:first-child:hover { background: var(--sand); border-color: var(--sand); }
 
-    section { margin-top: 30px; }
-    h3 { font-family: var(--serif); font-weight: 400; font-size: 1.2rem; color: var(--muted); margin: 0 0 10px; padding-bottom: 8px; border-bottom: 1px solid var(--line); }
-    .item { display: block; text-decoration: none; padding: 14px 16px; margin-bottom: 8px; border: 1px solid var(--line); border-radius: 14px; background: var(--card); transition: all .2s; }
-    .item:hover { border-color: var(--glow); transform: translateY(-1px); }
-    .item b { display: flex; justify-content: space-between; gap: 10px; font-weight: 600; font-size: 1rem; }
-    .item b::after { content: "↗"; color: var(--muted); font-weight: 400; }
-    .item span { display: block; color: var(--muted); font-size: .86rem; line-height: 1.45; margin-top: 3px; }
-    .item.highlight { border-color: rgba(232,179,106,.45); }
-    .item.highlight b { color: var(--glow); }
-    .chips { display: flex; flex-wrap: wrap; gap: 8px; }
-    .chip { padding: 7px 12px; border-radius: 999px; border: 1px solid var(--line); background: var(--card); font-size: .84rem; }
+    /* sections: a Doto label in orange, a kin-coloured bead, a dotted rule */
+    section { margin-top: 32px; }
+    h3 { display: flex; align-items: center; gap: 10px; font: 800 .8rem/1 var(--dot); letter-spacing: .16em; text-transform: uppercase; color: var(--label); margin: 0 0 12px; padding-bottom: 10px; border-bottom: 3px dotted color-mix(in srgb, var(--paper) 38%, transparent); }
+    h3::before { content: ""; width: 9px; height: 9px; border-radius: 50%; border: 2.5px solid var(--bead, var(--paper)); }
+    section:nth-of-type(4n+1) { --bead: var(--sun); }
+    section:nth-of-type(4n+2) { --bead: var(--violet); }
+    section:nth-of-type(4n+3) { --bead: var(--terracotta); }
+    section:nth-of-type(4n+4) { --bead: var(--dusk); }
+    .item { display: block; text-decoration: none; padding: 14px 16px; margin-bottom: 8px; border: 1.5px solid var(--line); background: var(--card); transition: border-color .2s, transform .2s; }
+    .item:hover { border-color: color-mix(in srgb, var(--paper) 70%, transparent); transform: translateY(-1px); }
+    .item b { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; font-size: 1.02rem; letter-spacing: -.005em; }
+    .item b::after { content: "↗"; opacity: .5; font-weight: 400; }
+    .item span { display: block; opacity: .68; font-size: .86rem; line-height: 1.45; margin-top: 3px; }
+    .item.highlight { border-left: 4px solid var(--signal); }
+    .item.highlight b::after { color: var(--label); opacity: 1; }
+    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
+    .chip { padding: 6px 12px; border-radius: 16px; border: 1.5px solid color-mix(in srgb, var(--paper) 40%, transparent); background: var(--card); font: 600 .82rem/1.3 var(--sans); }
 
-    footer { margin-top: 34px; text-align: center; display: flex; justify-content: center; gap: 22px; font-size: .9rem; }
-    footer a { color: var(--muted); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 2px; }
-    footer a:hover { color: var(--ink); }
-    @media (prefers-reduced-motion: reduce) { .kicker::before { animation: none; } .item:hover { transform: none; } }
+    footer { margin-top: 40px; display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 26px; }
+    footer a { font: 800 .76rem/1.2 var(--dot); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 1.5px solid currentColor; padding-bottom: 3px; opacity: .8; }
+    footer a:hover { color: var(--label); opacity: 1; }
+    a:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
+    @media (prefers-reduced-motion: reduce) { .kicker::before, .kin svg { animation: none; } .item:hover { transform: none; } }
   </style>
 </head>
 <body>
+  <svg id="field" aria-hidden="true"></svg>
   <main id="app" aria-live="polite"></main>
   <script>
     // Everything on this page comes from links.json: edit that file to update the page.
     const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const ext = (u) => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
 
+    // Salvaged parts (rings, beads, brackets, ties, cups, triangles), after Kin Garden's waiting kin.
+    const rng = (s) => () => ((s = (s * 16807) % 2147483647) / 2147483647);
+    const PAPER = "#EFE8D8", COLS = [PAPER, PAPER, PAPER, PAPER, PAPER, "#D9532B", "#D9532B", "#7B5CC4", "#F2D23A", "#6F9FD8"];
+    function part(R, x, y, s, c, w) {
+      const k = R(), g = `transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(${(R() * 360) | 0})"`;
+      if (k < .24) return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(s * .55).toFixed(1)}" fill="none" stroke="${c}" stroke-width="${w}"/>`;
+      if (k < .38) return `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${(s * .42).toFixed(1)}" fill="${c}"/>`;
+      if (k < .6) return `<path d="M${-s * .6} ${-s * .5}h${s * .6}v${s}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="square" ${g}/>`;
+      if (k < .74) return `<path d="M${-s * .6} 0h${s * 1.2}M0 0v${s * .8}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="square" ${g}/>`;
+      if (k < .86) return `<path d="M${-s * .5} ${-s * .5}v${s}h${s}v${-s}" fill="none" stroke="${c}" stroke-width="${w}" ${g}/>`;
+      return `<path d="M0 ${-s * .7}L${s * .7} ${s * .55}L${-s * .7} ${s * .55}Z" fill="${c}" ${g}/>`;
+    }
+    function kinCluster() { // a ring of parts around the photo
+      const R = rng(33); let o = "";
+      for (let i = 0; i < 46; i++) {
+        const a = R() * 6.2832, d = 62 + Math.pow(R(), 1.4) * 40;
+        o += part(R, 105 + Math.cos(a) * d, 105 + Math.sin(a) * d, 7 + R() * 6, COLS[(R() * COLS.length) | 0], 2.6);
+      }
+      return `<svg viewBox="0 0 210 210" aria-hidden="true">${o}</svg>`;
+    }
+    function drawField() { // a few stray parts drifting in the dark, thinning toward the sand
+      const W = innerWidth, H = innerHeight, R = rng(7), el = document.getElementById("field"); let o = "";
+      const n = Math.round(W * H / 26000);
+      for (let i = 0; i < n; i++) {
+        const x = R() * W, y = Math.pow(R(), 1.5) * H * .9, edge = Math.min(x, W - x) < W * .22 || W > 760;
+        if (!edge) continue;
+        o += part(R, x, y, 6 + R() * 7, COLS[(R() * COLS.length) | 0], 2.2);
+      }
+      el.setAttribute("viewBox", `0 0 ${W} ${H}`); el.innerHTML = o;
+    }
+    drawField(); addEventListener("resize", () => { clearTimeout(drawField.t); drawField.t = setTimeout(drawField, 200); });
+
     fetch("links.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
       const initials = d.name.split(" ").map((w) => w[0]).join("").slice(0, 3);
       let html = `<header>
-        ${d.photo ? `<img class="avatar" src="${esc(d.photo)}" alt="${esc(d.name)}">` : `<div class="avatar initials" aria-hidden="true">${esc(initials)}</div>`}
+        <div class="kin">${kinCluster()}${d.photo ? `<img class="avatar" src="${esc(d.photo)}" alt="${esc(d.name)}">` : `<div class="avatar initials" aria-hidden="true">${esc(initials)}</div>`}</div>
         <h1>${esc(d.name)}</h1>
         <p class="tagline">${esc(d.tagline)}</p>
         <p class="bio">${esc(d.bio)}</p>
         ${d.cta ? `<a class="cta" href="${esc(d.cta.url)}"${ext(d.cta.url)}>${esc(d.cta.label)}</a>` : ""}
       </header>`;
 
-      if (d.now) html += `<article class="now">
-        ${d.now.image ? `<img src="${esc(d.now.image)}" alt="${esc(d.now.title)}" loading="eager">` : ""}
-        <div class="body">
-          <span class="kicker">${esc(d.now.kicker)}</span>
-          <h2>${esc(d.now.title)}</h2>
-          <p>${esc(d.now.text)}</p>
-          <div class="btns">${d.now.links.map((l) => `<a class="btn" href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}</div>
-        </div>
-      </article>`;
+      if (d.now) {
+        const n = d.now, first = n.links && n.links[0];
+        const media = n.video
+          ? `<video class="media" src="${esc(n.video)}"${n.image ? ` poster="${esc(n.image)}"` : ""} autoplay muted loop playsinline preload="metadata" aria-label="${esc(n.title)}"></video>`
+          : n.image ? `<img class="media" src="${esc(n.image)}" alt="${esc(n.title)}" loading="eager">` : "";
+        html += `<article class="now">
+          ${first && media ? `<a href="${esc(first.url)}"${ext(first.url)} tabindex="-1" aria-hidden="true">${media}</a>` : media}
+          <div class="body">
+            <span class="kicker">${esc(n.kicker)}</span>
+            <h2>${esc(n.title)}</h2>
+            <p>${esc(n.text)}</p>
+            <div class="btns">${(n.links || []).map((l) => `<a class="btn" href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}</div>
+          </div>
+        </article>`;
+      }
 
       for (const s of d.sections || []) {
         html += `<section><h3>${esc(s.title)}</h3>`;

@@ -10,16 +10,17 @@
   "now": {
     "kicker": "Now · MoMA × Anthropic Creative Sprint",
     "title": "Kin Garden",
-    "text": "Selected for the MoMA × Anthropic Creative Sprint. Companions inspired by the people you love reflect on your day through real works from MoMA's collection. With Samar Yunes. Final presentation at MoMA, Dec 4.",
-    "image": "https://raw.githubusercontent.com/Ameliawb/MoMAxAnthropic/main/docs/images/garden-thumb.gif",
+    "text": "Bring someone you love. They wander MoMA's collection and come back with one work for you. Selected for the MoMA × Anthropic Creative Sprint, with Samar Younes. Final presentation at MoMA, Dec 4.",
+    "video": "kin-garden.mp4",
+    "image": "kin-garden.jpg",
     "links": [
+      {
+        "label": "Try it live",
+        "url": "https://kingarden.art"
+      },
       {
         "label": "Read the story",
         "url": "https://www.studioamelia.com/kin-garden"
-      },
-      {
-        "label": "Try it live",
-        "url": "https://kin-garden.vercel.app"
       },
       {
         "label": "Code",
