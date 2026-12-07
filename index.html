@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-  <meta name="theme-color" content="#E6D9C2" />
+  <meta name="theme-color" content="#000000" />
   <title>Amelia Winger-Bearskin · Links</title>
   <meta name="description" content="Artist and technologist. Professor at Hunter College. Now: Kin Garden for the MoMA × Anthropic Creative Sprint. On view at the Whitney." />
   <meta property="og:title" content="Amelia Winger-Bearskin" />
@@ -11,108 +11,135 @@
   <meta property="og:image" content="https://links.studioamelia.com/kin-garden.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Doto:wght@700..900&family=Libre+Franklin:wght@400;500;600;700;800&display=swap" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pontano+Sans:wght@400;600&family=Tenor+Sans&display=swap" />
   <style>
-    /* Kin Garden v5, fully pollinated: the field in bloom behind everything, words on paper like the app's text boxes.
-       Desert dusk values (Samar Younes); two typefaces: Doto (the world's voice) and Libre Franklin. */
+    /* In the language of Seed Protocol (seed-protocol-iota.vercel.app): black page, white type,
+       Tenor Sans headings, Pontano Sans body, red-underlined links, the seed piles' pink / violet / blue / amber,
+       and a live DLITE clock. */
     :root {
-      --ink: #0B1020; --paper: #EFE8D8; --haze: #E6D9C2; --sand: #E3B98C; --signal: #FF5A1F; --label: #D2501C;
-      --terracotta: #D9532B; --sun: #F2D23A; --violet: #7B5CC4; --dusk: #6F9FD8;
-      --panel: color-mix(in srgb, var(--paper) 94%, transparent);
-      --line: color-mix(in srgb, var(--ink) 22%, transparent);
-      --dot: "Doto", ui-monospace, monospace;
-      --sans: "Libre Franklin", "Helvetica Neue", Arial, sans-serif;
+      --bg: #000; --ink: #fff; --muted: #b9b3bd; --line: #2a2a2a; --card: #0d0d0d;
+      --red: #e0212e; --pink: #d77fa1; --violet: #7b4fa0; --blue: #2b3fa8; --amber: #e0894a;
+      --head: "Tenor Sans", "Helvetica Neue", Arial, sans-serif;
+      --body: "Pontano Sans", "Helvetica Neue", Arial, sans-serif;
+      --mono: ui-monospace, Menlo, monospace;
     }
     * { box-sizing: border-box; }
-    html { background: var(--haze); }
-    body { margin: 0; color: var(--ink); font: 400 16px/1.45 var(--sans); -webkit-font-smoothing: antialiased; min-height: 100vh; }
-    #garden { position: fixed; inset: 0; z-index: -1; background: var(--haze) url("garden.jpg") center / cover no-repeat; animation: breathe 30s ease-in-out infinite alternate; }
-    @keyframes breathe { to { transform: scale(1.03); } }
-    main { max-width: 560px; margin: 0 auto; padding: max(28px, env(safe-area-inset-top)) 16px 0; }
+    html { background: var(--bg); }
+    body { margin: 0; background: var(--bg); color: var(--ink); font: 400 16px/1.55 var(--body); -webkit-font-smoothing: antialiased; }
     a { color: inherit; }
-    .panel { background: var(--panel); box-shadow: 0 2px 18px rgba(11,16,32,.18); }
+    .u { text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    a:hover { color: var(--pink); }
+    a:focus-visible { outline: 2px solid var(--pink); outline-offset: 3px; }
+    main { max-width: 560px; margin: 0 auto; padding: 0 0 calc(40px + env(safe-area-inset-bottom)); }
+    .pad { padding: 0 20px; }
 
-    /* header: the photo glows like a kin back from the lens; name and bio sit on paper */
-    header { text-align: center; }
-    .glow { position: relative; width: 190px; height: 190px; margin: 0 auto -4px; display: grid; place-items: center;
-      background: radial-gradient(circle, rgba(255,252,240,1) 0%, rgba(255,250,236,.95) 45%, rgba(255,246,226,.6) 60%, rgba(255,246,226,0) 71%); }
-    .avatar { width: 112px; height: 112px; border-radius: 50%; object-fit: cover; background: var(--paper); box-shadow: 0 0 0 3px var(--ink), 0 0 0 7px var(--sun); }
-    .avatar.initials { display: flex; align-items: center; justify-content: center; font: 900 2rem var(--dot); }
-    .hed { padding: 16px 18px 20px; }
-    h1 { font: 800 clamp(2.2rem, 10vw, 3rem)/.94 var(--sans); letter-spacing: -.035em; margin: 0 auto 10px; max-width: 11ch; text-wrap: balance; }
-    .tagline { font: 800 .84rem/1 var(--dot); letter-spacing: .16em; text-transform: uppercase; color: var(--label); margin: 0 0 12px; }
-    .bio { font-size: .97rem; line-height: 1.5; margin: 0 auto; max-width: 42ch; text-wrap: pretty; }
-    .cta { display: inline-block; margin-top: 14px; font: 800 1.35rem/1 var(--sans); letter-spacing: -.01em; text-decoration: none; padding-bottom: 5px; border-bottom: 4px solid var(--signal); }
-    .cta:hover { color: var(--label); }
+    /* the seed banner: a seed pile under a pink-violet wash, photo resting on its edge */
+    .banner { position: relative; height: 170px; margin: max(10px, env(safe-area-inset-top)) 10px 0;
+      background: linear-gradient(120deg, color-mix(in srgb, var(--pink) 55%, transparent), color-mix(in srgb, var(--violet) 70%, transparent)),
+        url("https://images.squarespace-cdn.com/content/v1/606a19bd66650222fae685ef/c0efef28-08d9-43c7-ad9f-5fbd42fec086/sp64.jpg?format=1000w") center / cover no-repeat,
+        linear-gradient(120deg, var(--pink), var(--violet)); }
+    .avatar { position: absolute; left: 20px; bottom: -48px; width: 104px; height: 104px; border-radius: 50%; object-fit: cover;
+      border: 3px solid var(--bg); box-shadow: 0 0 0 2px var(--pink), 0 0 28px rgba(215,127,161,.45); background: var(--card); }
+    .avatar.initials { display: flex; align-items: center; justify-content: center; font: 400 2rem var(--head); }
+
+    header.pad { padding-top: 64px; }
+    h1 { font: 400 clamp(2.4rem, 11vw, 3.3rem)/1 var(--head); letter-spacing: -.02em; margin: 0 0 10px; }
+    .tagline { font: 400 .9rem/1.4 var(--mono); color: var(--muted); letter-spacing: .04em; margin: 0 0 14px; }
+    .bio { font-size: 1.05rem; margin: 0; text-wrap: pretty; }
+    .cta { display: inline-block; margin-top: 18px; background: #fff; color: #000; text-decoration: none; padding: 12px 22px; font: 400 1.05rem var(--head); letter-spacing: .02em; }
+    .cta:hover { background: var(--pink); color: #000; }
+
+    /* DLITE clock, as on the Seed Protocol page */
+    .clock { display: flex; gap: 14px; align-items: center; margin: 26px 20px 0; padding: 12px 14px; border: 1px solid var(--line); }
+    .clock svg { width: 40px; height: 40px; flex: none; filter: drop-shadow(0 0 10px rgba(215,127,161,.35)); }
+    .clock .lab { margin: 0; font-size: .68rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
+    .clock .t { margin: 1px 0 0; font: 400 1.35rem/1.15 var(--mono); color: var(--pink); font-variant-numeric: tabular-nums; }
 
     /* the Now card */
-    .now { margin-top: 22px; }
-    .now .media { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: var(--haze); }
+    .now { margin: 30px 20px 0; border: 1px solid #fff; background: var(--card); }
+    .now .media { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #111; }
     .now .body { padding: 16px 18px 20px; }
-    .kicker { display: inline-flex; align-items: center; gap: 9px; font: 800 .72rem/1.3 var(--dot); letter-spacing: .14em; text-transform: uppercase; color: var(--label); }
-    .kicker::before { content: ""; flex: none; width: 9px; height: 9px; border-radius: 50%; background: var(--signal); box-shadow: 0 0 10px var(--signal); animation: pulse 2.4s ease-in-out infinite; }
-    @keyframes pulse { 50% { opacity: .3; } }
-    .now h2 { font: 900 2.3rem/1 var(--dot); letter-spacing: .02em; margin: 10px 0 8px; }
-    .now p { margin: 0 0 16px; line-height: 1.5; font-size: .96rem; text-wrap: pretty; }
+    .kicker { font: 400 .78rem/1.4 var(--mono); color: var(--pink); letter-spacing: .04em; }
+    .now h2 { font: 400 2.2rem/1.05 var(--head); letter-spacing: -.02em; margin: 8px 0 8px; }
+    .now p { margin: 0 0 16px; color: #e9e4ec; text-wrap: pretty; }
     .btns { display: grid; grid-template-columns: 1.25fr 1fr .7fr; gap: 8px; }
-    .btn { display: flex; align-items: center; justify-content: center; min-height: 46px; text-align: center; text-decoration: none; padding: 10px 8px; border: 1.5px solid var(--ink); font: 800 .74rem/1.1 var(--dot); letter-spacing: .1em; text-transform: uppercase; transition: background .15s, color .15s; }
-    .btn:hover { background: var(--ink); color: var(--paper); }
-    .btn:first-child { background: var(--ink); color: var(--paper); font: 800 1rem/1.1 var(--sans); letter-spacing: -.01em; text-transform: none; box-shadow: inset 0 -4px 0 var(--signal); }
-    .btn:first-child:hover { background: #1B1830; }
+    .btn { display: flex; align-items: center; justify-content: center; min-height: 46px; text-align: center; text-decoration: none; padding: 10px 8px;
+      border: 1px solid #fff; font: 400 .95rem/1.15 var(--head); transition: background .15s, color .15s; }
+    .btn:hover { background: var(--pink); border-color: var(--pink); color: #000; }
+    .btn:first-child { background: #fff; color: #000; }
+    .btn:first-child:hover { background: var(--pink); }
 
-    /* sections: a Doto tag on paper, like the words the kin leave in the field */
-    section { margin-top: 26px; }
-    h3 { display: inline-flex; align-items: center; gap: 9px; font: 800 .8rem/1 var(--dot); letter-spacing: .16em; text-transform: uppercase; margin: 0 0 8px; padding: 8px 12px; background: var(--panel); }
-    h3::before { content: ""; width: 9px; height: 9px; border-radius: 50%; background: var(--bead, var(--signal)); box-shadow: 0 0 0 2px var(--ink); }
-    section:nth-of-type(4n+1) { --bead: var(--sun); }
-    section:nth-of-type(4n+2) { --bead: var(--violet); }
-    section:nth-of-type(4n+3) { --bead: var(--terracotta); }
-    section:nth-of-type(4n+4) { --bead: var(--dusk); }
-    .item { display: block; text-decoration: none; padding: 13px 16px; margin-bottom: 7px; transition: transform .2s, background .2s; }
-    .item:hover { background: var(--paper); transform: translateY(-1px); }
-    .item b { display: flex; justify-content: space-between; gap: 10px; font-weight: 700; font-size: 1.02rem; letter-spacing: -.005em; }
-    .item b::after { content: "↗"; opacity: .55; font-weight: 400; }
-    .item span { display: block; opacity: .74; font-size: .86rem; line-height: 1.45; margin-top: 3px; }
-    .item.highlight { box-shadow: inset 5px 0 0 var(--signal), 0 2px 18px rgba(11,16,32,.18); }
-    .item.highlight b::after { color: var(--signal); opacity: 1; }
-    .chips { display: flex; flex-wrap: wrap; gap: 7px; }
-    .chip { padding: 6px 12px; border-radius: 16px; background: var(--panel); box-shadow: 0 1px 10px rgba(11,16,32,.16); font: 600 .82rem/1.3 var(--sans); }
+    /* sections: big Tenor headings, rows ruled like the Seed Bank Directory */
+    section { margin-top: 44px; }
+    h3 { font: 400 1.75rem/1.1 var(--head); letter-spacing: -.02em; margin: 0 0 6px; display: flex; align-items: center; gap: 12px; }
+    h3::after { content: ""; flex: 1; height: 2px; background: var(--seed, var(--red)); opacity: .9; }
+    section:nth-of-type(5n+1) { --seed: var(--red); }
+    section:nth-of-type(5n+2) { --seed: var(--pink); }
+    section:nth-of-type(5n+3) { --seed: var(--violet); }
+    section:nth-of-type(5n+4) { --seed: var(--amber); }
+    section:nth-of-type(5n+5) { --seed: var(--blue); }
+    .item { display: block; text-decoration: none; padding: 14px 0 14px; border-top: 1px solid var(--line); }
+    .item:first-of-type { border-top: 0; }
+    .item b { display: flex; justify-content: space-between; gap: 12px; font: 400 1.18rem/1.25 var(--head); }
+    .item b em { font-style: normal; text-decoration: underline; text-decoration-color: var(--red); text-decoration-thickness: 2px; text-underline-offset: 4px; }
+    .item b::after { content: "↗"; color: var(--muted); font-family: var(--body); }
+    .item span { display: block; color: var(--muted); font-size: .95rem; margin-top: 4px; }
+    .item:hover b em { color: var(--pink); }
+    .item.highlight { border-left: 3px solid var(--amber); padding-left: 14px; margin-left: -17px; }
+    .item.highlight b::after { color: var(--amber); }
+    .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 10px; }
+    .chip { padding: 7px 12px; border: 1px solid #555; font-size: .92rem; line-height: 1.3; }
 
-    /* footer: the bead band from the bottom of the garden */
-    footer { margin: 34px -16px 0; padding: 18px 16px calc(64px + env(safe-area-inset-bottom)); display: flex; justify-content: center; flex-wrap: wrap; gap: 14px 26px;
-      background: url("garden-band.jpg") left bottom / auto 52px repeat-x, linear-gradient(to bottom, transparent, color-mix(in srgb, var(--paper) 88%, transparent) 30%); }
-    footer a { font: 800 .76rem/1.2 var(--dot); letter-spacing: .14em; text-transform: uppercase; text-decoration: none; border-bottom: 2px solid var(--signal); padding-bottom: 3px; }
-    footer a:hover { color: var(--label); }
-    a:focus-visible { outline: 2px solid var(--signal); outline-offset: 3px; }
-    @media (prefers-reduced-motion: reduce) { #garden, .kicker::before { animation: none; } .item:hover { transform: none; } }
+    footer { margin: 56px 20px 0; padding-top: 18px; border-top: 1px solid var(--line); display: flex; flex-wrap: wrap; gap: 12px 24px; }
+    footer a { font-size: 1rem; }
+    @media (max-width: 380px) { .btns { grid-template-columns: 1fr 1fr; } .btn:first-child { grid-column: 1 / -1; } }
   </style>
 </head>
 <body>
-  <div id="garden" aria-hidden="true"></div>
   <main id="app" aria-live="polite"></main>
   <script>
     // Everything on this page comes from links.json: edit that file to update the page.
     const esc = (s = "") => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
     const ext = (u) => /^https?:/.test(u) ? ' target="_blank" rel="noopener"' : "";
 
+
+    // DLITE: the Seed Protocol clock. Bearskin time runs about 15 minutes behind Earth clocks.
+    function startClock() {
+      const out = document.getElementById("dlite"), lit = document.getElementById("lit");
+      if (!out) return;
+      const SYN = 29.530588853, EPOCH = Date.UTC(2000, 0, 6, 18, 14), pad = (n, w = 2) => String(n).padStart(w, "0");
+      const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+      const moon = (t) => {
+        const f = ((((t - EPOCH) / 864e5) % SYN + SYN) % SYN) / SYN, c = Math.cos(2 * Math.PI * f), r = 48;
+        lit.setAttribute("d", `M0,${-r} A${r},${r} 0 0 1 0,${r} A${Math.abs(c) * r},${r} 0 0 ${c > 0 ? 0 : 1} 0,${-r} Z`);
+        if (f > .5) lit.setAttribute("transform", "scale(-1 1)");
+      };
+      const tick = () => {
+        const t = Date.now(), d = new Date(t - 15 * 60 * 1000);
+        out.textContent = `${pad(d.getUTCHours())}:${pad(d.getUTCMinutes())}:${pad(d.getUTCSeconds())}.${pad(d.getUTCMilliseconds(), 3)}${still ? "" : pad(Math.floor((performance.now() % 1) * 1e4), 4)}`;
+        still ? setTimeout(tick, 1000) : requestAnimationFrame(tick);
+      };
+      moon(Date.now()); tick();
+    }
+
     fetch("links.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
       const initials = d.name.split(" ").map((w) => w[0]).join("").slice(0, 3);
-      let html = `<header>
-        <div class="glow">${d.photo ? `<img class="avatar" src="${esc(d.photo)}" alt="${esc(d.name)}">` : `<div class="avatar initials" aria-hidden="true">${esc(initials)}</div>`}</div>
-        <div class="hed panel">
-          <h1>${esc(d.name)}</h1>
-          <p class="tagline">${esc(d.tagline)}</p>
-          <p class="bio">${esc(d.bio)}</p>
-          ${d.cta ? `<a class="cta" href="${esc(d.cta.url)}"${ext(d.cta.url)}>${esc(d.cta.label)}</a>` : ""}
-        </div>
-      </header>`;
+      let html = `<div class="banner" aria-hidden="false">${d.photo ? `<img class="avatar" src="${esc(d.photo)}" alt="${esc(d.name)}">` : `<div class="avatar initials" aria-hidden="true">${esc(initials)}</div>`}</div>
+      <header class="pad">
+        <h1>${esc(d.name)}</h1>
+        <p class="tagline">${esc(d.tagline)}</p>
+        <p class="bio">${esc(d.bio)}</p>
+        ${d.cta ? `<a class="cta" href="${esc(d.cta.url)}"${ext(d.cta.url)}>${esc(d.cta.label)}</a>` : ""}
+      </header>
+      <div class="clock" role="timer" aria-live="off"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="48" fill="#1a1420" stroke="#3a2d40"/><path id="lit" fill="#f4e9f0"/></svg>
+        <div><p class="lab">Dynamical Lunar Indigenous Time, now</p><p class="t" id="dlite">&nbsp;</p></div></div>`;
 
       if (d.now) {
         const n = d.now, first = n.links && n.links[0];
         const media = n.video
           ? `<video class="media" src="${esc(n.video)}"${n.image ? ` poster="${esc(n.image)}"` : ""} autoplay muted loop playsinline preload="metadata" aria-label="${esc(n.title)}"></video>`
           : n.image ? `<img class="media" src="${esc(n.image)}" alt="${esc(n.title)}" loading="eager">` : "";
-        html += `<article class="now panel">
+        html += `<article class="now">
           ${first && media ? `<a href="${esc(first.url)}"${ext(first.url)} tabindex="-1" aria-hidden="true">${media}</a>` : media}
           <div class="body">
             <span class="kicker">${esc(n.kicker)}</span>
@@ -124,13 +151,14 @@
       }
 
       for (const s of d.sections || []) {
-        html += `<section><h3>${esc(s.title)}</h3>`;
-        if (s.items) html += s.items.map((i) => `<a class="item panel${i.highlight ? " highlight" : ""}" href="${esc(i.url)}"${ext(i.url)}><b>${esc(i.title)}</b>${i.meta ? `<span>${esc(i.meta)}</span>` : ""}</a>`).join("");
+        html += `<section class="pad"><h3>${esc(s.title)}</h3>`;
+        if (s.items) html += s.items.map((i) => `<a class="item${i.highlight ? " highlight" : ""}" href="${esc(i.url)}"${ext(i.url)}><b><em>${esc(i.title)}</em></b>${i.meta ? `<span>${esc(i.meta)}</span>` : ""}</a>`).join("");
         if (s.chips) html += `<div class="chips">${s.chips.map((c) => `<span class="chip">${esc(c)}</span>`).join("")}</div>`;
         html += `</section>`;
       }
-      if (d.footer) html += `<footer>${d.footer.map((l) => `<a href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}</footer>`;
+      if (d.footer) html += `<footer>${d.footer.map((l) => `<a class="u" href="${esc(l.url)}"${ext(l.url)}>${esc(l.label)}</a>`).join("")}</footer>`;
       document.getElementById("app").innerHTML = html;
+      startClock();
     }).catch(() => {
       document.getElementById("app").innerHTML = '<p style="text-align:center">Visit <a href="https://www.studioamelia.com">studioamelia.com</a></p>';
     });
