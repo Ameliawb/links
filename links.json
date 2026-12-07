@@ -3,6 +3,11 @@
   "tagline": "Artist & Technologist",
   "bio": "Associate Professor at Hunter College, CUNY, where I lead the Co-Creation cohort. Building with AI since 2011. Work on view at the Whitney; in the collections of the Guggenheim and the Smithsonian. I am a member of the Seneca-Cayuga Nation and I live in Brooklyn, NY.",
   "photo": "photo.jpg",
+  "site": {
+    "label": "Visit studioamelia.com",
+    "note": "Artworks, writing, talks and news",
+    "url": "https://www.studioamelia.com"
+  },
   "cta": {
     "label": "Get in touch",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLScWAKs_sTqhVPJLbPeVd1x9_kZ4xzZRazE8aQMpfPIAOYXE_Q/viewform"
