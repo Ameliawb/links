@@ -13,9 +13,9 @@
     "url": "https://docs.google.com/forms/d/e/1FAIpQLScWAKs_sTqhVPJLbPeVd1x9_kZ4xzZRazE8aQMpfPIAOYXE_Q/viewform"
   },
   "now": {
-    "kicker": "Now · MoMA × Anthropic Creative Sprint",
+    "kicker": "New · MoMA × Anthropic Creative Sprint",
     "title": "Kin Garden",
-    "text": "Bring someone you love. They wander MoMA's collection and come back with one work for you. Selected for the MoMA × Anthropic Creative Sprint, with Samar Younes. Final presentation at MoMA, Dec 4.",
+    "text": "Bring someone you love. They wander MoMA's collection and come back with one work for you. Made with Samar Younes for the MoMA × Anthropic Creative Sprint and presented at MoMA on Dec 4.",
     "video": "kin-garden.mp4",
     "image": "kin-garden.jpg",
     "links": [
@@ -47,23 +47,7 @@
           "title": "Frist Art Museum",
           "meta": "Shimmer: Dreaming the Posthuman · through Jan 3, 2027",
           "url": "https://fristartmuseum.org/exhibition/shimmer-dreaming-the-posthuman/"
-        },
-        {
-          "title": "ICA at MECA&D",
-          "meta": "Dear Data · through Dec 13, 2026",
-          "url": "https://meca.edu/ica/dear-data/"
         }
-      ]
-    },
-    {
-      "title": "In the collections of",
-      "chips": [
-        "Whitney Museum of American Art",
-        "Guggenheim Museum",
-        "Smithsonian American Art Museum",
-        "KADIST",
-        "McCord Museum",
-        "Thoma Foundation"
       ]
     },
     {
@@ -75,6 +59,11 @@
           "url": "https://whitney.org/exhibitions/amelia-winger-bearskin"
         },
         {
+          "title": "Encoded",
+          "meta": "AR takeover of the Met's American Wing with 16 other Native artists · two 2026 Webby Awards",
+          "url": "https://www.encodedatthemet.com/"
+        },
+        {
           "title": "Nearest Neighbor",
           "meta": "Christie's Augmented Intelligence, the first AI sale at a major auction house",
           "url": "https://www.studioamelia.com/nearestneighbor"
@@ -83,11 +72,31 @@
           "title": "Seed Protocol",
           "meta": "Seeds for the moon · Feral File · curated by Christiane Paul",
           "url": "https://seed-protocol-iota.vercel.app"
+        }
+      ]
+    },
+    {
+      "title": "Books & writing",
+      "items": [
+        {
+          "title": "Shimmer: Artists Dream a Posthuman World",
+          "meta": "MIT Press, 2026 · my essay \"Antecedent Technologies in the World of Shimmer\"",
+          "url": "https://www.penguinrandomhouse.com/books/828118/shimmer-by-edited-by-mark-w-scala-and-nora-khan/"
+        },
+        {
+          "title": "artport: 2001–2026",
+          "meta": "Whitney / Yale University Press exhibition catalog · edited by Christiane Paul",
+          "url": "https://backstory.london/products/artport"
         },
         {
           "title": "Collective Wisdom",
-          "meta": "Book · MIT Press",
+          "meta": "Co-author · MIT Press",
           "url": "https://www.studioamelia.com/collectivewisdom"
+        },
+        {
+          "title": "Talks, writing & press",
+          "meta": "October, The Brooklyn Rail, Yale Journal of Law & Technology, Serpentine and more",
+          "url": "https://www.studioamelia.com/talks"
         }
       ]
     },
@@ -95,14 +104,30 @@
       "title": "Developers × AI",
       "items": [
         {
+          "title": "Developer relations",
+          "meta": "Developer advocate and technical educator · Contentful, New America · 25+ talks and workshops",
+          "url": "https://www.studioamelia.com/developer-relations",
+          "highlight": true
+        },
+        {
           "title": "Developer education at scale",
           "meta": "Former Developer Evangelist at Contentful · programs reached ~100,000 developers",
-          "url": "https://www.studioamelia.com"
+          "url": "https://www.studioamelia.com/developer-relations"
         },
         {
           "title": "AI enablement",
-          "meta": "Leading AI enablement for government teams across 11 states · teaching responsible AI at Hunter College",
+          "meta": "Leading AI enablement for government teams across 11 states with New America · teaching responsible AI at Hunter College",
           "url": "https://www.studioamelia.com/about"
+        },
+        {
+          "title": "Processing Foundation",
+          "meta": "Board member · the open-source home of Processing and p5.js",
+          "url": "https://processingfoundation.org/people"
+        },
+        {
+          "title": "Code on GitHub",
+          "meta": "Kin Garden, Seed Protocol, this page and more",
+          "url": "https://github.com/Ameliawb"
         },
         {
           "title": "Wampum.Codes",
@@ -122,8 +147,20 @@
       ]
     },
     {
+      "title": "In the collections of",
+      "chips": [
+        "Whitney Museum of American Art",
+        "Guggenheim Museum",
+        "Smithsonian American Art Museum",
+        "KADIST",
+        "McCord Museum",
+        "Thoma Foundation"
+      ]
+    },
+    {
       "title": "Honors",
       "chips": [
+        "Two 2026 Webby Awards · Encoded",
         "Stanford HAI Research Fellow · Artist & Technologist in Residence",
         "Sundance Art of Practice Fellow · MacArthur Foundation",
         "$1M Bloomberg Mayors Challenge · IDEA New Rochelle",
@@ -139,6 +176,18 @@
     {
       "label": "studioamelia.com",
       "url": "https://www.studioamelia.com"
+    },
+    {
+      "label": "LinkedIn",
+      "url": "https://www.linkedin.com/in/ameliawb"
+    },
+    {
+      "label": "GitHub",
+      "url": "https://github.com/Ameliawb"
+    },
+    {
+      "label": "Medium",
+      "url": "https://studioamelia.medium.com/"
     },
     {
       "label": "Contact",
