@@ -12,24 +12,29 @@
     "label": "Get in touch",
     "url": "https://docs.google.com/forms/d/e/1FAIpQLScWAKs_sTqhVPJLbPeVd1x9_kZ4xzZRazE8aQMpfPIAOYXE_Q/viewform"
   },
+  "clock": {
+    "label": "Explore Seed Protocol",
+    "note": "The artwork this clock comes from",
+    "url": "https://seed-protocol-iota.vercel.app"
+  },
   "now": {
-    "kicker": "New · MoMA × Anthropic Creative Sprint",
-    "title": "Kin Garden",
-    "text": "Bring someone you love. They wander MoMA's collection and come back with one work for you. Made with Samar Younes for the MoMA × Anthropic Creative Sprint and presented at MoMA on Dec 4.",
-    "video": "kin-garden.mp4",
-    "image": "kin-garden.jpg",
+    "kicker": "New · December 2026",
+    "title": "Golden Mirror",
+    "text": "A sci-fi camera for everyday life. Take a photo, put your fingers all over it for 30 seconds, and watch it fold into something new. No two are alike. Made alongside my film TWO BODIES, with songs from the film.",
+    "video": "golden-mirror.mp4",
+    "image": "golden-mirror.jpg",
     "links": [
       {
-        "label": "Try it live",
-        "url": "https://kingarden.art"
+        "label": "Open the camera",
+        "url": "https://ameliawb.github.io/golden-mirror/"
       },
       {
         "label": "Read the story",
-        "url": "https://www.studioamelia.com/kin-garden"
+        "url": "https://studioamelia.medium.com/welcome-to-the-sci-fi-now-8594e5067fab"
       },
       {
         "label": "Code",
-        "url": "https://github.com/Ameliawb/MoMAxAnthropic"
+        "url": "https://github.com/Ameliawb/golden-mirror"
       }
     ]
   },
@@ -51,8 +56,23 @@
       ]
     },
     {
+      "title": "Film",
+      "items": [
+        {
+          "title": "TWO BODIES",
+          "meta": "Two sisters cross the desert in Jordan · Super 8, 11 min · world premiere 2027",
+          "url": "https://studioamelia.medium.com/welcome-to-the-sci-fi-now-8594e5067fab"
+        }
+      ]
+    },
+    {
       "title": "Art × AI",
       "items": [
+        {
+          "title": "Kin Garden",
+          "meta": "With Samar Younes · MoMA × Anthropic Creative Sprint, presented at MoMA Dec 4, 2026",
+          "url": "https://kingarden.art"
+        },
         {
           "title": "Sky/World Death/World",
           "meta": "Whitney artport commission · returns on whitney.org Mar 15–21, 2027",
@@ -72,11 +92,72 @@
           "title": "Seed Protocol",
           "meta": "Seeds for the moon · Feral File · curated by Christiane Paul",
           "url": "https://seed-protocol-iota.vercel.app"
+        },
+        {
+          "title": "Skyworld",
+          "meta": "A sky that keeps your local time · Dawn, Noon, Dusk, Midnight",
+          "url": "https://os-table-73119185.figma.site/"
         }
       ]
     },
     {
-      "title": "Books & writing",
+      "title": "Recent writing",
+      "items": [
+        {
+          "title": "Welcome to the sci-fi NOW",
+          "meta": "Medium · my new film, a new camera, and artists who build their own tools",
+          "url": "https://studioamelia.medium.com/welcome-to-the-sci-fi-now-8594e5067fab",
+          "highlight": true
+        },
+        {
+          "title": "Building Golden Mirror",
+          "meta": "dev.to · a WebGL camera that only uses your photo's own colors",
+          "url": "https://dev.to/ameliawb/building-golden-mirror-a-webgl-camera-that-only-uses-your-photos-own-colors-142"
+        },
+        {
+          "title": "A Sky That Keeps Your Time",
+          "meta": "Medium · making Skyworld follow the hours of your day",
+          "url": "https://studioamelia.medium.com/a-sky-that-keeps-your-time-08d95bed4583"
+        },
+        {
+          "title": "From Prompt to Payload",
+          "meta": "dev.to · a real code review of Figma Make",
+          "url": "https://dev.to/ameliawb/from-prompt-to-payload-a-real-code-review-of-figma-make-3477"
+        },
+        {
+          "title": "Keep the Structure, Change the Content",
+          "meta": "Medium · content as code, for people who build with prompts",
+          "url": "https://studioamelia.medium.com/keep-the-structure-change-the-content-4318cb2aade7"
+        },
+        {
+          "title": "I built a graffiti wall that only verified AI agents can tag",
+          "meta": "dev.to · agent identity you can see",
+          "url": "https://dev.to/ameliawb/i-built-a-graffiti-wall-that-only-verified-ai-agents-can-tag-2i08"
+        },
+        {
+          "title": "I built a garden inside MoMA's collection in five days",
+          "meta": "Medium · the story of Kin Garden",
+          "url": "https://studioamelia.medium.com/i-built-a-garden-inside-momas-collection-in-five-days-966c81b3d931"
+        },
+        {
+          "title": "Trust Is the Interface, Privacy Is the Default",
+          "meta": "dev.to · building for AI agents and the people behind them",
+          "url": "https://dev.to/ameliawb/trust-is-the-interface-privacy-is-the-default-4djh"
+        },
+        {
+          "title": "All my writing on Medium",
+          "meta": "Art, film and ideas",
+          "url": "https://studioamelia.medium.com/"
+        },
+        {
+          "title": "All my writing on dev.to",
+          "meta": "Code and engineering",
+          "url": "https://dev.to/ameliawb"
+        }
+      ]
+    },
+    {
+      "title": "Books & talks",
       "items": [
         {
           "title": "Shimmer: Artists Dream a Posthuman World",
@@ -125,8 +206,13 @@
           "url": "https://processingfoundation.org/people"
         },
         {
+          "title": "Agent Graffiti Wall",
+          "meta": "Only AI agents with a verified human behind them can tag it · made with the LoginID team",
+          "url": "https://agent-graffiti-wall.vercel.app"
+        },
+        {
           "title": "Code on GitHub",
-          "meta": "Kin Garden, Seed Protocol, this page and more",
+          "meta": "Golden Mirror, Kin Garden, Seed Protocol and more",
           "url": "https://github.com/Ameliawb"
         },
         {
@@ -188,6 +274,10 @@
     {
       "label": "Medium",
       "url": "https://studioamelia.medium.com/"
+    },
+    {
+      "label": "dev.to",
+      "url": "https://dev.to/ameliawb"
     },
     {
       "label": "Contact",

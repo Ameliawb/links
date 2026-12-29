@@ -5,10 +5,10 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <meta name="theme-color" content="#000000" />
   <title>Amelia Winger-Bearskin · Links</title>
-  <meta name="description" content="Artist and technologist. Professor at Hunter College. Kin Garden for the MoMA × Anthropic Creative Sprint. On view at the Whitney." />
+  <meta name="description" content="Artist and technologist. Professor at Hunter College. Golden Mirror, a sci-fi camera for everyday life. On view at the Whitney." />
   <meta property="og:title" content="Amelia Winger-Bearskin" />
-  <meta property="og:description" content="Now: Kin Garden, MoMA × Anthropic Creative Sprint · On view at the Whitney" />
-  <meta property="og:image" content="https://links.studioamelia.com/kin-garden.jpg" />
+  <meta property="og:description" content="New: Golden Mirror, a sci-fi camera for everyday life · On view at the Whitney" />
+  <meta property="og:image" content="https://links.studioamelia.com/golden-mirror.jpg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Pontano+Sans:wght@400;600&family=Tenor+Sans&display=swap" />
@@ -68,7 +68,14 @@
     .cta:hover { background: var(--pink); border-color: var(--pink); color: #000; }
 
     /* DLITE clock, as on the Seed Protocol page */
-    .clock { background: rgba(0,0,0,.55); display: flex; gap: 14px; align-items: center; margin: 26px 20px 0; padding: 12px 14px; border: 1px solid var(--line); }
+    .clock { background: rgba(0,0,0,.55); display: block; margin: 26px 20px 0; border: 1px solid var(--pink); color: #fff; text-decoration: none; }
+    .clock .face { display: flex; gap: 14px; align-items: center; padding: 12px 14px; }
+    .clock .lab, .clock .t { display: block; }
+    .clock .go { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 12px 14px; background: var(--pink); color: #000; }
+    .clock .go b { display: block; font: 400 1.15rem/1.2 var(--head); }
+    .clock .go small { display: block; font-size: .85rem; line-height: 1.35; }
+    .clock .go i { font-style: normal; font-size: 1.5rem; }
+    .clock:hover .go, .clock:focus-visible .go { background: #fff; }
     .clock svg { width: 40px; height: 40px; flex: none; filter: drop-shadow(0 0 10px rgba(215,127,161,.35)); }
     .clock .lab { margin: 0; font-size: .68rem; color: var(--muted); letter-spacing: .08em; text-transform: uppercase; }
     .clock .t { margin: 1px 0 0; font: 400 1.35rem/1.15 var(--mono); color: var(--pink); font-variant-numeric: tabular-nums; }
@@ -177,8 +184,9 @@
         <p class="bio">${esc(d.bio)}</p>
         ${d.cta ? `<a class="cta" href="${esc(d.cta.url)}"${ext(d.cta.url)}>${esc(d.cta.label)}</a>` : ""}
       </header>
-      <div class="clock" role="timer" aria-live="off"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="48" fill="#1a1420" stroke="#3a2d40"/><path id="lit" fill="#f4e9f0"/></svg>
-        <div><p class="lab">Dynamical Lunar Indigenous Time, now</p><p class="t" id="dlite">&nbsp;</p></div></div>`;
+      <a class="clock" href="${esc(d.clock.url)}"${ext(d.clock.url)} aria-label="${esc(d.clock.label)}: ${esc(d.clock.note)}"><span class="face"><svg viewBox="-50 -50 100 100" aria-hidden="true"><circle r="48" fill="#1a1420" stroke="#3a2d40"/><path id="lit" fill="#f4e9f0"/></svg>
+        <span><span class="lab">Dynamical Lunar Indigenous Time, now</span><span class="t" id="dlite">&nbsp;</span></span></span>
+        <span class="go"><span><b>${esc(d.clock.label)}</b><small>${esc(d.clock.note)}</small></span><i aria-hidden="true">→</i></span></a>`;
 
       if (d.now) {
         const n = d.now, first = n.links && n.links[0];
